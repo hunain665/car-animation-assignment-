@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    position: relative;
+    overflow-x: hidden;
+    background-image: url(hhhh.jpg);
+    background-size:cover ;
+}
+
+.highway {
+    width: 500%;
+    height: 785px;
+    display: block;
+    background-image: url(highway.png);
+    background-repeat: repeat-x;
+    z-index: 1;
+    position: absolute;
+    left: 0;
+    bottom: 100px;
+    right: 0;
+    animation: highway 100s linear infinite;
+}
+@keyframes  highway
+{   
+    100%{
+        transform: translatex(-10000px);
+    }
+}
+
+
+.car{
+    background-image: url( my\ car.png);
+    height: 1200px;
+    background-repeat: no-repeat;
+    z-index: 6;
+    position: absolute;
+    left: 100px;
+    bottom: 10px;
+    right: 1000px;
+    display: block; 
+    animation: car 4s linear infinite;
+}
+@keyframes car{
+    100%{
+        transform:translateX(9000px) ;
+    }
+
+}
